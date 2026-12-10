@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "killsound",
+	"version": "${version}",
+	"name": "KillSound",
+	"description": "Свой звук при убийстве: булава, вагонетка, кристалл, смерть от падения.",
+	"authors": [
+		"march"
+	],
+	"license": "MIT",
+	"contact": {
+		"homepage": "https://github.com/marchwackem/killsound",
+		"sources": "https://github.com/marchwackem/killsound",
+		"issues": "https://github.com/marchwackem/killsound/issues"
+	},
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"march.killsound.KillSoundClient"
+		]
+	},
+	"mixins": [
+		"killsound.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
